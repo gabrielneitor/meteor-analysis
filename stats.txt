@@ -1,0 +1,2 @@
+Total events: 861
+Tiempo promedio entre meteoros: 200.41 segundos
